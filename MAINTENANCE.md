@@ -144,7 +144,7 @@ The activity panel shows the top five languages plus an `OTHER` segment. The lab
 
 2. Run `python scripts/generate_assets.py`.
 
-3. Update the **Open Source** tables in `README.md` with the new PR links and descriptions. The SVG is the visual summary; the Markdown tables are the accessible, linkable record.
+3. Update the **Open Source** tables in `README.md` with the new PR links and descriptions. Each repository table is wrapped in a `<details>` block so the README stays compact; keep the `<summary>` count in sync with the table. The SVG is the visual summary; the Markdown tables are the accessible, linkable record.
 
 ## Update the hero
 
