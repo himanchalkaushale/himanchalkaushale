@@ -1,0 +1,75 @@
+{
+ "totalBytes": 3497061,
+ "languages": [
+  {
+   "name": "TypeScript",
+   "bytes": 1124185,
+   "percent": 32.15
+  },
+  {
+   "name": "Python",
+   "bytes": 894713,
+   "percent": 25.58
+  },
+  {
+   "name": "JavaScript",
+   "bytes": 827023,
+   "percent": 23.65
+  },
+  {
+   "name": "HTML",
+   "bytes": 214641,
+   "percent": 6.14
+  },
+  {
+   "name": "CSS",
+   "bytes": 198478,
+   "percent": 5.68
+  },
+  {
+   "name": "Rust",
+   "bytes": 80975,
+   "percent": 2.32
+  },
+  {
+   "name": "Java",
+   "bytes": 62990,
+   "percent": 1.8
+  },
+  {
+   "name": "PLpgSQL",
+   "bytes": 49788,
+   "percent": 1.42
+  },
+  {
+   "name": "Jupyter Notebook",
+   "bytes": 35753,
+   "percent": 1.02
+  },
+  {
+   "name": "Shell",
+   "bytes": 7072,
+   "percent": 0.2
+  },
+  {
+   "name": "Dockerfile",
+   "bytes": 649,
+   "percent": 0.02
+  },
+  {
+   "name": "Mako",
+   "bytes": 630,
+   "percent": 0.02
+  },
+  {
+   "name": "Nix",
+   "bytes": 96,
+   "percent": 0.0
+  },
+  {
+   "name": "Procfile",
+   "bytes": 68,
+   "percent": 0.0
+  }
+ ]
+}

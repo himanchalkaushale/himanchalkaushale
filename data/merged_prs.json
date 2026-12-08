@@ -1,0 +1,170 @@
+[
+ {
+  "repository": "torch-spyre/torch-spyre",
+  "number": 6209,
+  "title": "fix: initialize runtime before device_layout transfer in fresh process",
+  "url": "https://github.com/torch-spyre/torch-spyre/pull/6209",
+  "mergedAt": "2026-12-07T18:51:56Z"
+ },
+ {
+  "repository": "commons-app/apps-android-commons",
+  "number": 7298,
+  "title": "nearby: expand building filter subclasses by lowering threshold to 100",
+  "url": "https://github.com/commons-app/apps-android-commons/pull/7298",
+  "mergedAt": "2026-11-11T10:01:02Z"
+ },
+ {
+  "repository": "apache/iggy",
+  "number": 4839,
+  "title": "fix(gateways): accept librdkafka 2.x Metadata v9 trailing placeholder bytes",
+  "url": "https://github.com/apache/iggy/pull/4839",
+  "mergedAt": "2026-11-16T12:30:19Z"
+ },
+ {
+  "repository": "smallvec/smallvec",
+  "number": 869,
+  "title": "fix: point v1 repository metadata to smallvec/smallvec",
+  "url": "https://github.com/smallvec/smallvec/pull/869",
+  "mergedAt": "2026-11-10T10:19:21Z"
+ },
+ {
+  "repository": "docker/docs",
+  "number": 26602,
+  "title": "Fix S3 and azblob cache backend availability labels",
+  "url": "https://github.com/docker/docs/pull/26602",
+  "mergedAt": "2026-11-12T14:01:44Z"
+ },
+ {
+  "repository": "apache/iggy",
+  "number": 4822,
+  "title": "fix(gateways): enforce topic management authorization in CreateTopics\u00e2\u20ac\u00a6",
+  "url": "https://github.com/apache/iggy/pull/4822",
+  "mergedAt": "2026-12-07T07:06:28Z"
+ },
+ {
+  "repository": "apache/iggy",
+  "number": 4802,
+  "title": "feat(php): add sink data producer example",
+  "url": "https://github.com/apache/iggy/pull/4802",
+  "mergedAt": "2026-12-08T15:18:53Z"
+ },
+ {
+  "repository": "commons-app/apps-android-commons",
+  "number": 7263,
+  "title": "fix: replace unsafe !! assertions with safe null-handling in upload ",
+  "url": "https://github.com/commons-app/apps-android-commons/pull/7263",
+  "mergedAt": "2026-11-09T14:30:24Z"
+ },
+ {
+  "repository": "commons-app/apps-android-commons",
+  "number": 7256,
+  "title": "refactor: resolve Detekt TooManyFunctions in ContributionsListFragment (#7141)",
+  "url": "https://github.com/commons-app/apps-android-commons/pull/7256",
+  "mergedAt": "2026-11-06T19:03:19Z"
+ },
+ {
+  "repository": "commons-app/apps-android-commons",
+  "number": 7247,
+  "title": "refactor: resolve Detekt TooManyFunctions in NearbyParentFragmentPresenter (#7135)",
+  "url": "https://github.com/commons-app/apps-android-commons/pull/7247",
+  "mergedAt": "2026-11-06T16:02:59Z"
+ },
+ {
+  "repository": "commons-app/apps-android-commons",
+  "number": 7244,
+  "title": "Refactor upload classes to reduce Detekt TooManyFunctions violations",
+  "url": "https://github.com/commons-app/apps-android-commons/pull/7244",
+  "mergedAt": "2026-11-05T08:01:56Z"
+ },
+ {
+  "repository": "Soneso/stellar-agent-wallet",
+  "number": 546,
+  "title": "Introduce the seed before profile enrollment",
+  "url": "https://github.com/Soneso/stellar-agent-wallet/pull/546",
+  "mergedAt": "2026-11-03T00:41:29Z"
+ },
+ {
+  "repository": "commons-app/apps-android-commons",
+  "number": 7231,
+  "title": "refactor: split UploadWorker to resolve Detekt TooManyFunctions (#7146)",
+  "url": "https://github.com/commons-app/apps-android-commons/pull/7231",
+  "mergedAt": "2026-11-03T15:13:59Z"
+ },
+ {
+  "repository": "apache/iggy",
+  "number": 4710,
+  "title": "feat(python): add sink data producer example",
+  "url": "https://github.com/apache/iggy/pull/4710",
+  "mergedAt": "2026-11-05T07:32:49Z"
+ },
+ {
+  "repository": "Soneso/stellar-agent-wallet",
+  "number": 531,
+  "title": "docs: explain cross-check skip and threshold reasons consistently",
+  "url": "https://github.com/Soneso/stellar-agent-wallet/pull/531",
+  "mergedAt": "2026-11-02T04:10:23Z"
+ },
+ {
+  "repository": "commons-app/apps-android-commons",
+  "number": 7218,
+  "title": "refactor: resolve Detekt TooManyFunctions in MainActivity (#7143)",
+  "url": "https://github.com/commons-app/apps-android-commons/pull/7218",
+  "mergedAt": "2026-11-01T12:19:28Z"
+ },
+ {
+  "repository": "Azure/azure-sdk-for-java",
+  "number": 51049,
+  "title": "Enhance Javadoc and startup guidance for group name configurations",
+  "url": "https://github.com/Azure/azure-sdk-for-java/pull/51049",
+  "mergedAt": "2026-11-09T02:20:58Z"
+ },
+ {
+  "repository": "awslabs/visual-asset-management-system",
+  "number": 939,
+  "title": "fix: Remove excessive console.error logging in handleValidationError",
+  "url": "https://github.com/awslabs/visual-asset-management-system/pull/939",
+  "mergedAt": "2026-10-31T20:19:17Z"
+ },
+ {
+  "repository": "commons-app/apps-android-commons",
+  "number": 7205,
+  "title": "Apply ktlint formatting to db, kvstore, repository, and data packages\u00e2\u20ac\u00a6",
+  "url": "https://github.com/commons-app/apps-android-commons/pull/7205",
+  "mergedAt": "2026-10-31T02:19:44Z"
+ },
+ {
+  "repository": "commons-app/apps-android-commons",
+  "number": 7204,
+  "title": "refactor(zoom): extract TransformLimiter from DefaultZoomableController",
+  "url": "https://github.com/commons-app/apps-android-commons/pull/7204",
+  "mergedAt": "2026-11-02T05:23:59Z"
+ },
+ {
+  "repository": "irbis-sh/zen-desktop",
+  "number": 856,
+  "title": "chore: remove redundant CLAUDE.md",
+  "url": "https://github.com/irbis-sh/zen-desktop/pull/856",
+  "mergedAt": "2026-10-30T13:05:47Z"
+ },
+ {
+  "repository": "lingdojo/kana-dojo",
+  "number": 32692,
+  "title": "content: add new anime quote",
+  "url": "https://github.com/lingdojo/kana-dojo/pull/32692",
+  "mergedAt": "2026-10-18T10:10:05Z"
+ },
+ {
+  "repository": "HeyPuter/puter",
+  "number": 4165,
+  "title": "fix(gui): resize app content above mobile keyboard",
+  "url": "https://github.com/HeyPuter/puter/pull/4165",
+  "mergedAt": "2026-10-13T15:53:45Z"
+ },
+ {
+  "repository": "himanchalkaushale/Contributor-Health-Maintainer-Experience-Dashboard",
+  "number": 1,
+  "title": "Feat/analytics modules",
+  "url": "https://github.com/himanchalkaushale/Contributor-Health-Maintainer-Experience-Dashboard/pull/1",
+  "mergedAt": "2026-06-29T18:38:08Z"
+ }
+]
