@@ -109,8 +109,8 @@ I care about clear interfaces, boring reliability, and code that is easy to chan
 ## GitHub Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity.svg" alt="GitHub activity snapshot: 303 contributions, 211 commits, 39 pull requests opened, 24 merged, 57 public repositories, contribution graph, and language distribution." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-2026-12-08-dark.svg">
+  <img src="assets/activity-2026-12-08.svg" alt="GitHub activity snapshot: 303 contributions, 211 commits, 39 pull requests opened, 24 merged, 57 public repositories, contribution graph, and language distribution." width="100%">
 </picture>
 
 The graph above is a snapshot generated from GitHub's contribution calendar. For the live view, see [github.com/himanchalkaushale](https://github.com/himanchalkaushale).

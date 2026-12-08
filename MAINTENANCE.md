@@ -13,8 +13,8 @@ The README is intentionally static: GitHub renders Markdown and SVG, so there is
 | `assets/contributions-dark.svg` | Dark open-source ledger. |
 | `assets/projects.svg` | Light project grid. |
 | `assets/projects-dark.svg` | Dark project grid. |
-| `assets/activity.svg` | Light contribution graph, stats, and language distribution. |
-| `assets/activity-dark.svg` | Dark activity panel. |
+| `assets/activity-2026-12-08.svg` | Light contribution graph, stats, and language distribution. |
+| `assets/activity-2026-12-08-dark.svg` | Dark activity panel. |
 | `data/contributions.json` | Contribution calendar and profile stats snapshot. |
 | `data/languages.json` | Language totals across owned source repositories. |
 | `data/merged_prs.json` | Merged PR snapshot used when updating the README tables. |
@@ -79,7 +79,7 @@ The README is intentionally static: GitHub renders Markdown and SVG, so there is
    python scripts/generate_assets.py
    ```
 
-4. Update the snapshot date in `scripts/generate_assets.py` (`SNAPSHOT 2026-12-08`) and the activity copy in `README.md` if the date range changes.
+4. Update the snapshot date in `scripts/generate_assets.py` (`SNAPSHOT 2026-12-08`) and the activity copy in `README.md` if the date range changes. If GitHub's image cache still serves an old activity panel, bump the version suffix in the generated filename (for example, `activity-2026-12-08.svg` → `activity-2026-12-15.svg`) and update the two `activity-...` paths in `README.md`.
 
 ## Update language distribution
 

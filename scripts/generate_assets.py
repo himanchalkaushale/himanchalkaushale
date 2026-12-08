@@ -433,7 +433,7 @@ def main() -> None:
         (ASSETS / f"hero{suffix}.svg").write_text(hero(theme), encoding="utf-8")
         (ASSETS / f"contributions{suffix}.svg").write_text(contributions(theme), encoding="utf-8")
         (ASSETS / f"projects{suffix}.svg").write_text(projects(theme), encoding="utf-8")
-        (ASSETS / f"activity{suffix}.svg").write_text(activity(theme, data, languages), encoding="utf-8")
+        (ASSETS / f"activity-2026-12-08{suffix}.svg").write_text(activity(theme, data, languages), encoding="utf-8")
     print("Generated 8 SVG assets in", ASSETS)
 
 
