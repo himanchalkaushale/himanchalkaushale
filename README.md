@@ -114,25 +114,14 @@ I've had **24 pull requests merged across 12 repositories**. The work ranges fro
 
 ---
 
-## Selected Work
+## Known Technologies
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <img src="assets/projects.svg" alt="Six selected projects: Agent-WT, DevBrain, News Bias Detector and Classifier, AI-WAF, LatentLens, and PathWise AI." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/technologies-dark.svg">
+  <img src="assets/technologies.svg" alt="Known technologies: Rust, Java, Python, TypeScript, JavaScript, Kotlin, Spring Boot, FastAPI, Node.js, Express, React, Tailwind CSS, Vite, scikit-learn, Pandas, NumPy, Streamlit, Docker, Git, GitHub, Linux, PostgreSQL, MongoDB, and PyTorch." width="100%">
 </picture>
 
-- **[Agent-WT](https://github.com/himanchalkaushale/Agent-WT)** — A native Rust CLI that gives every coding task its own branch, worktree, terminal, and supervised agent process.<br>
-  `Rust` · `Git worktrees` · `CLI`
-- **[DevBrain](https://github.com/himanchalkaushale/DevBrain)** — A local-first memory layer that turns an Obsidian vault into a queryable knowledge base for Claude Code over MCP. Currently in the design phase.<br>
-  `MCP` · `Ollama` · `Markdown`
-- **[News Bias Detector and Classifier](https://github.com/himanchalkaushale/News-Bias-Detector-and-Classifier)** — An end-to-end NLP system for political bias, emotional tone, and topic analysis, with SHAP explanations and a Streamlit dashboard.<br>
-  `Python` · `scikit-learn` · `Streamlit`
-- **AI-WAF** — A transformer-based web application firewall for detecting malicious HTTP traffic. The repository is private; available on request.<br>
-  `Python` · `FastAPI` · `Transformers`
-- **[LatentLens](https://github.com/himanchalkaushale/LatentLens)** — An explainable ESS intelligence platform that scores electronic-component risk relative to its manufacturing lot.<br>
-  `Python` · `FastAPI` · `XGBoost`
-- **[PathWise AI](https://github.com/himanchalkaushale/PathWise-AI)** — An AI learning roadmap generator with structured modules, interactive lessons, quizzes, and progress tracking.<br>
-  `React` · `Express` · `MongoDB`
+I work across the stack: typed frontends, backend services, data/ML pipelines, and the tooling that ships them. The logos above are the technologies I reach for most often.
 
 ---
 
@@ -150,25 +139,8 @@ I care about clear interfaces, boring reliability, and code that is easy to chan
 
 ---
 
-## GitHub Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-2026-12-08-dark.svg">
-  <img src="assets/activity-2026-12-08.svg" alt="GitHub activity snapshot: 303 contributions, 211 commits, 39 pull requests opened, 24 merged, 57 public repositories, contribution graph, and language distribution." width="100%">
-</picture>
-
-The graph above is a snapshot generated from GitHub's contribution calendar. For the live view, see [github.com/himanchalkaushale](https://github.com/himanchalkaushale).
-
-- **303 contributions** in the last 12 months, including **211 commits** and **39 pull requests opened**.
-- **24 pull requests merged** across **12 repositories**.
-- **9 merged PRs** in Wikimedia Commons Android, including six Detekt/ktlint refactors.
-- **4 merged PRs** in Apache Iggy across gateway authorization, Kafka metadata, and SDK examples.
-- **1 merged PR each** in AWS VAMS, Azure SDK for Java, IBM torch-spyre, and Puter.
-
----
-
 <p align="center">
-  <sub>Built with Markdown and custom SVG. No trackers, no third-party widgets.</sub>
+  <sub>Built with Markdown and custom SVG. No trackers, no third-party runtime widgets.</sub>
 </p>
 
 <p align="center">

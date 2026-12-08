@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import html
 import json
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,6 +42,7 @@ THEMES = {
         "g3": "#52525b",
         "g4": "#18181b",
         "seg": ["#18181b", "#3f3f46", "#71717a", "#a1a1aa", "#d4d4d8", "#e4e4e7"],
+        "tileStroke": "#e4e4e7",
     },
     "dark": {
         "bg": "#0d1117",
@@ -59,6 +61,7 @@ THEMES = {
         "g3": "#b1bac4",
         "g4": "#f0f6fc",
         "seg": ["#f0f6fc", "#c9d1d9", "#8b949e", "#6e7681", "#30363d", "#21262d"],
+        "tileStroke": "#30363d",
     },
 }
 
@@ -130,6 +133,7 @@ def rect(
     stroke: str | None = None,
     rx: float = 0,
     opacity: float | None = None,
+    stroke_width: float | None = None,
 ) -> str:
     attrs = [
         f'x="{x:g}"',
@@ -144,6 +148,8 @@ def rect(
         attrs.append(f'rx="{rx:g}"')
     if opacity is not None:
         attrs.append(f'opacity="{opacity:g}"')
+    if stroke_width is not None:
+        attrs.append(f'stroke-width="{stroke_width:g}"')
     return f"<rect {' '.join(attrs)}/>"
 
 
@@ -331,6 +337,103 @@ def projects(theme: dict[str, str]) -> str:
     return "".join(parts)
 
 
+TECHNOLOGIES = [
+    ("rust", "Rust"),
+    ("openjdk", "Java"),
+    ("python", "Python"),
+    ("typescript", "TypeScript"),
+    ("javascript", "JavaScript"),
+    ("kotlin", "Kotlin"),
+    ("springboot", "Spring Boot"),
+    ("fastapi", "FastAPI"),
+    ("nodedotjs", "Node.js"),
+    ("express", "Express"),
+    ("react", "React"),
+    ("tailwindcss", "Tailwind CSS"),
+    ("vite", "Vite"),
+    ("scikitlearn", "scikit-learn"),
+    ("pandas", "Pandas"),
+    ("numpy", "NumPy"),
+    ("streamlit", "Streamlit"),
+    ("docker", "Docker"),
+    ("git", "Git"),
+    ("github", "GitHub"),
+    ("linux", "Linux"),
+    ("postgresql", "PostgreSQL"),
+    ("mongodb", "MongoDB"),
+    ("pytorch", "PyTorch"),
+]
+
+
+def load_logo(slug: str) -> tuple[str, str]:
+    root = ET.parse(ASSETS / "logos" / f"{slug}.svg").getroot()
+    fill = root.get("fill", "#000000")
+    path = root.find("{http://www.w3.org/2000/svg}path")
+    if path is None:
+        raise ValueError(f"No path found in {slug}.svg")
+    return fill, path.get("d", "")
+
+
+def technologies(theme: dict[str, str]) -> str:
+    c = theme
+    parts = [svg_open(
+        1200,
+        860,
+        "Known technologies",
+        "A colorful grid of languages, frameworks, and tools: Rust, Java, Python, TypeScript, JavaScript, Kotlin, Spring Boot, FastAPI, Node.js, Express, React, Tailwind CSS, Vite, scikit-learn, Pandas, NumPy, Streamlit, Docker, Git, GitHub, Linux, PostgreSQL, MongoDB, and PyTorch.",
+    )]
+    parts.append(
+        '<defs>'
+        '<linearGradient id="rainbow" x1="0" y1="0" x2="1200" y2="860" gradientUnits="userSpaceOnUse">'
+        '<stop offset="0" stop-color="#ff3b30"/>'
+        '<stop offset="0.16" stop-color="#ff9500"/>'
+        '<stop offset="0.33" stop-color="#ffcc00"/>'
+        '<stop offset="0.5" stop-color="#34c759"/>'
+        '<stop offset="0.66" stop-color="#00c7be"/>'
+        '<stop offset="0.83" stop-color="#007aff"/>'
+        '<stop offset="1" stop-color="#af52de"/>'
+        '<animateTransform attributeName="gradientTransform" type="rotate" from="0 600 430" to="360 600 430" dur="14s" repeatCount="indefinite"/>'
+        '</linearGradient>'
+        '</defs>'
+    )
+    parts.append(rect(4, 4, 1192, 852, fill="none", stroke="url(#rainbow)", rx=24, stroke_width=8))
+    parts.append(rect(12, 12, 1176, 836, fill=c["bg"], rx=20))
+    parts.append(rect(20, 20, 1160, 820, fill="none", stroke=c["line"], rx=16))
+    parts.append(text(64, 72, "02 / KNOWN TECHNOLOGIES", size=11, fill=c["muted"], family=MONO, spacing=2.2))
+    parts.append(text(64, 132, "Known technologies", size=48, fill=c["ink"], family=SERIF, spacing=-1))
+    parts.append(text(64, 166, "The languages, frameworks, and tools I reach for when building software.", size=16, fill=c["body"]))
+    rainbow = ["#ff3b30", "#ff9500", "#ffcc00", "#34c759", "#00c7be", "#007aff", "#af52de"]
+    for index, color in enumerate(rainbow[:6]):
+        parts.append(circle(1010 + index * 20, 120, 5, fill=color))
+    parts.append(text(1136, 146, "STACK", size=9, fill=c["muted"], family=MONO, anchor="end", spacing=1.4))
+    parts.append(text(1136, 164, "24 TOOLS", size=9, fill=c["muted"], family=MONO, anchor="end", spacing=1.4))
+    angles = [-1.5, 1.2, -0.8, 1.5, -1.2, 0.8]
+    for index, (slug, name) in enumerate(TECHNOLOGIES):
+        col = index % 6
+        row = index // 6
+        x = 80 + col * 176
+        y = 220 + row * 136
+        cx, cy = x + 80, y + 60
+        angle = angles[index % len(angles)]
+        fill, path_d = load_logo(slug)
+        parts.append(f'<g transform="rotate({angle} {cx} {cy})">')
+        parts.append(rect(x, y, 160, 120, fill="#ffffff", stroke=c["tileStroke"], rx=18))
+        parts.append(circle(cx, y + 48, 28, fill=fill, opacity=0.12))
+        parts.append(
+            f'<g transform="translate({x + 64} {y + 32}) scale(1.333333)" fill="{fill}">'
+            f'<path d="{html.escape(path_d, quote=True)}"/>'
+            '</g>'
+        )
+        parts.append(text(cx, y + 100, name, size=12, fill="#18181b", family=SANS, weight=600, anchor="middle"))
+        parts.append(rect(x + 24, y + 108, 112, 3, fill=fill, rx=1.5, opacity=0.85))
+        parts.append(circle(x + 140, y + 20, 4, fill=fill))
+        parts.append('</g>')
+    parts.append(text(64, 800, "Logos: Simple Icons (CC0 1.0).", size=9, fill=c["muted"], family=MONO))
+    parts.append(text(1136, 800, "02 / KNOWN TECHNOLOGIES", size=9, fill=c["muted"], family=MONO, anchor="end", spacing=1.2))
+    parts.append("</svg>\n")
+    return "".join(parts)
+
+
 def activity(theme: dict[str, str], data: dict, languages: dict) -> str:
     c = theme
     stats = data["stats"]
@@ -434,7 +537,8 @@ def main() -> None:
         (ASSETS / f"contributions{suffix}.svg").write_text(contributions(theme), encoding="utf-8")
         (ASSETS / f"projects{suffix}.svg").write_text(projects(theme), encoding="utf-8")
         (ASSETS / f"activity-2026-12-08{suffix}.svg").write_text(activity(theme, data, languages), encoding="utf-8")
-    print("Generated 8 SVG assets in", ASSETS)
+        (ASSETS / f"technologies{suffix}.svg").write_text(technologies(theme), encoding="utf-8")
+    print("Generated 10 SVG assets in", ASSETS)
 
 
 if __name__ == "__main__":
