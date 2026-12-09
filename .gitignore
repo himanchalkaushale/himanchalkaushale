@@ -4,3 +4,9 @@ __pycache__/
 *.pyc
 payload.json
 rendered.html
+_asset_cache/
+_payload.json
+_sheet.html
+_preview_*.html
+README.md.editorial-backup
+README-preview.html
