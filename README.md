@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on [Buidling Rust and Python tooling for AI coding agents](https://github.com/himanchalkaushale/Agent-WT)
 
-- 🌱 I’m currently learning ** Sprigboot, Microservices , Distributed systems, Rust, and agentic developer tooling**
+- 🌱 I’m currently learning **Sprigboot, Microservices , Distributed systems, Rust, and agentic developer tooling**
 
 - 👯 I’m looking to collaborate on [Wikimedia Commons Android, Apache Iggy, and Azure SDK for Java](https://github.com/apache/iggy)
 
