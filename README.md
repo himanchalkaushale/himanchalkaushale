@@ -3,9 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=himanchalkaushale&label=Profile%20views&color=0e75b6&style=flat" alt="himanchalkaushale" /> </p>
 
-- 🔭 I’m currently working on [Building Rust and Python tooling for AI coding agents](https://github.com/himanchalkaushale/Agent-WT)
+- 🔭 I’m currently working on [Buidling Rust and Python tooling for AI coding agents](https://github.com/himanchalkaushale/Agent-WT)
 
-- 🌱 I’m currently learning **Distributed systems, Rust, and agentic developer tooling**
+- 🌱 I’m currently learning ** Sprigboot, Microservices , Distributed systems, Rust, and agentic developer tooling**
 
 - 👯 I’m looking to collaborate on [Wikimedia Commons Android, Apache Iggy, and Azure SDK for Java](https://github.com/apache/iggy)
 
